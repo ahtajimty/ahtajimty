@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080b20"/><stop offset="1" stop-color="#292445"/></linearGradient><radialGradient id="halo"><stop stop-color="#d9c4f5" stop-opacity=".25"/><stop offset="1" stop-color="#d9c4f5" stop-opacity="0"/></radialGradient><linearGradient id="gold"><stop stop-color="#9a8059"/><stop offset=".5" stop-color="#f0d8a6"/><stop offset="1" stop-color="#9a8059"/></linearGradient></defs>
+<rect width="1200" height="420" rx="12" fill="url(#sky)"/><circle cx="940" cy="103" r="155" fill="url(#halo)"/><path d="M965 47 A66 66 0 1 0 1010 150 A65 65 0 0 1 965 47" fill="#e9d9ba"/>
+<g fill="#e8d3a4"><circle cx="85" cy="60" r="2"/><circle cx="177" cy="108" r="1.5"/><circle cx="270" cy="48" r="2"/><circle cx="390" cy="90" r="1"/><circle cx="560" cy="42" r="2"/><circle cx="722" cy="80" r="1.5"/><circle cx="810" cy="35" r="2"/><circle cx="1120" cy="78" r="2"/><circle cx="1080" cy="220" r="1.5"/><circle cx="90" cy="270" r="1.5"/><circle cx="330" cy="300" r="2"/><circle cx="760" cy="275" r="1.5"/></g>
+<g fill="#d9c2ef"><path d="M137 40l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/><path d="M1060 120l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/><path d="M690 45l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></g>
+<path d="M0 360 Q90 295 180 355 T360 350 T540 365 T720 345 T900 360 T1080 340 T1200 355 V420H0Z" fill="#8a82b0" opacity=".12"/><path d="M0 385 Q110 345 220 390 T440 380 T660 390 T880 380 T1100 390 T1200 370V420H0Z" fill="#b5a3d3" opacity=".12"/>
+<rect x="16" y="16" width="1168" height="388" rx="8" fill="none" stroke="#b49b70" stroke-opacity=".55"/>
+<g transform="translate(600 111) rotate(-15)" fill="#e8d3ad"><path d="M-66 4L-17 -5L15 -60L26 -61L17 -6L76 -3Q91 0 76 7L17 12L25 52L15 53L-17 14L-66 8L-78 25L-88 25L-83 5L-88 -15L-78 -15Z"/></g>
+<path d="M300 133Q430 167 516 125" fill="none" stroke="#e7cfa2" stroke-dasharray="3 8" opacity=".45"/>
+<text x="600" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#dbc6f3">Wings Among the Stars</text>
+<path d="M300 238H565M635 238H900" stroke="url(#gold)"/><path d="M600 226L604 234L616 238L604 242L600 250L596 242L584 238L596 234Z" fill="#e8d3ad"/>
+<text x="600" y="281" text-anchor="middle" font-family="Georgia,serif" font-size="24" letter-spacing="3" fill="#e8d3ad">AIRPLANE TICKET BOOKING SYSTEM</text>
+<text x="600" y="328" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#c3b5dc">Every journey begins with a destination and a dream.</text>
+</svg>
