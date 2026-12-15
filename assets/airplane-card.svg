@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="184" viewBox="0 0 1200 184">
+<defs><radialGradient id="glow"><stop stop-color="#7754A5" stop-opacity=".85"/><stop offset="1" stop-color="#161625"/></radialGradient><linearGradient id="edge"><stop stop-color="#68577F"/><stop offset=".5" stop-color="#A28ABC"/><stop offset="1" stop-color="#68577F"/></linearGradient></defs>
+<rect width="1200" height="184" fill="#0F1117"/><rect x="7" y="7" width="1186" height="170" rx="17" fill="#151524" stroke="url(#edge)" stroke-width="2"/>
+<rect x="34" y="33" width="130" height="118" rx="8" fill="url(#glow)"/>
+<g transform="translate(99 92) rotate(-35)" fill="#E5D7FA" stroke="#C4A5F2" stroke-width="2" stroke-linejoin="round"><path d="M-47 -3 L-12 -7 L5 -42 L15 -42 L9 -7 L42 -5 Q55 0 42 5 L9 7 L15 42 L5 42 L-12 7 L-47 3 L-57 18 L-65 18 L-60 0 L-65 -18 L-57 -18 Z"/></g>
+<path d="M43 47l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM151 125l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#E8CA82"/>
+<path d="M202 30V154" stroke="#665579" stroke-width="2"/>
+<text x="236" y="68" font-family="Georgia, Times New Roman, serif" font-size="43" fill="#EAE7F5">Airplane Ticket Booking System</text>
+<text x="236" y="111" font-family="Arial, sans-serif" font-size="27" fill="#D1CDDF">Flight reservations and passenger management</text>
+<text x="236" y="147" font-family="Arial, sans-serif" font-size="23" fill="#E8CA82">C  ·  BCrypt  ·  File Handling  ·  Windows</text>
+<path d="M1151 33 Q1154 45 1165 48 Q1154 51 1151 63 Q1148 51 1137 48 Q1148 45 1151 33Z" fill="#E8CA82"/>
+</svg>
