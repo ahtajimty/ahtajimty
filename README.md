@@ -74,6 +74,61 @@ Short, accurate project description.
 <p align="center"><a href="https://github.com/ahtajimty#contributions">View my live GitHub contribution calendar</a></p>
 
 <p align="center"><img src="assets/heading-connect.png" width="100%" alt="Connect With Me" /></p>
+<!-- FEATURED PROJECTS START -->
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ahtajimty/Airplane-Ticket-Booking-System/main/assets/divider.svg" width="85%" alt="Celestial divider"/>
+</p>
+
+<h2 align="center">✦ Featured Projects ✦</h2>
+
+<p align="center">
+  <i>Little creations from my universe</i>
+</p>
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/ahtajimty/Airplane-Ticket-Booking-System">
+  <img src="https://raw.githubusercontent.com/ahtajimty/Airplane-Ticket-Booking-System/main/assets/banner.svg" width="90%" alt="Wings Among the Stars"/>
+</a>
+
+<h3>✧ Wings Among the Stars ✧</h3>
+
+<b>Airplane Ticket Booking System</b>
+
+<p>
+  <i>Every journey begins with a destination and a dream.</i>
+</p>
+
+<p>
+  A console-based airline reservation system crafted in C,<br>
+  featuring user authentication, passenger management,<br>
+  flight reservations and simulated payments.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/C_Language-302840?style=for-the-badge&logo=c&logoColor=D8C4F2"/>
+  <img src="https://img.shields.io/badge/Windows-302840?style=for-the-badge&logoColor=D8C4F2"/>
+  <img src="https://img.shields.io/badge/BCrypt-302840?style=for-the-badge&logoColor=E2CB98"/>
+  <img src="https://img.shields.io/badge/File_Handling-302840?style=for-the-badge&logoColor=E2CB98"/>
+</p>
+
+<a href="https://github.com/ahtajimty/Airplane-Ticket-Booking-System">
+  <img src="https://img.shields.io/badge/✦_Explore_Project-393047?style=for-the-badge&logo=github&logoColor=E2CB98"/>
+</a>
+
+</div>
+
+<br>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ahtajimty/Airplane-Ticket-Booking-System/main/assets/divider.svg" width="85%" alt="Celestial divider"/>
+</p>
+
+<!-- FEATURED PROJECTS END -->
+
 
 <p align="center"><a href="https://github.com/ahtajimty"><img src="https://img.shields.io/badge/GitHub-34354B?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a></p>
 
