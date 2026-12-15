@@ -1,9 +1,9 @@
-<p align="center"><img src="assets/banner.png" width="100%" alt="Moonlit castle, golden butterfly and stardust over a peaceful lake" /></p>
-<p align="center"><img src="assets/title.png" width="78%" alt="Stardust &amp; Spells — Where Code Meets Magic" /><br /><sub>Dream ✦ Create ✦ Explore</sub></p>
+<p align="center"><img src="assets/banner-v4.jpg" width="100%" alt="Stardust &amp; Spells — Where Code Meets Magic. Dream, Create, Explore. Moonlit castle and golden butterfly." /></p>
 
 <p align="center"><img src="assets/heading-welcome.png" width="100%" alt="Welcome to My Universe" /></p>
-<p align="center"><strong>Hi, I'm Ahtaj Jahan Imty</strong><br /><em>Computer Science &amp; Engineering Student</em></p>
-<p align="center">Exploring programming, machine learning and creative software development.<br />Turning curiosity into code and ideas into reality.</p>
+<h3 align="center">Hi, I'm Ahtaj Jahan Imty</h3>
+<p align="center"><em>Computer Science &amp; Engineering Student</em></p>
+<p align="center">Exploring programming, machine learning and creative software development.</p>
 
 <p align="center"><img src="assets/heading-about.png" width="100%" alt="About Me" /></p>
 
@@ -23,17 +23,17 @@
 <p align="center"><em>Technologies I am learning and working with.</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-557DAA?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=FFFFFF" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-E8CA82?style=for-the-badge&amp;logo=python&amp;logoColor=171827" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-C18EB1?style=for-the-badge&amp;logo=openjdk&amp;logoColor=171827" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML-DD936F?style=for-the-badge&amp;logo=html5&amp;logoColor=171827" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-8CA8D9?style=for-the-badge&amp;logo=css&amp;logoColor=171827" alt="CSS" />
+  <img src="https://img.shields.io/badge/C%2B%2B-211B30?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=87B9EF" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-211B30?style=for-the-badge&amp;logo=python&amp;logoColor=F4D477" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-211B30?style=for-the-badge&amp;logo=openjdk&amp;logoColor=E8A4BB" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML-211B30?style=for-the-badge&amp;logo=html5&amp;logoColor=F4A17B" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-211B30?style=for-the-badge&amp;logo=css&amp;logoColor=9FBFFF" alt="CSS" />
   <br />
-  <img src="https://img.shields.io/badge/JavaScript-F0D77F?style=for-the-badge&amp;logo=javascript&amp;logoColor=171827" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Git-E6A184?style=for-the-badge&amp;logo=git&amp;logoColor=171827" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-34354B?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-BCA3EB?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=171827" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/FastAPI-8CCEC9?style=for-the-badge&amp;logo=fastapi&amp;logoColor=171827" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/JavaScript-211B30?style=for-the-badge&amp;logo=javascript&amp;logoColor=F4D477" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Git-211B30?style=for-the-badge&amp;logo=git&amp;logoColor=F2A68C" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-211B30?style=for-the-badge&amp;logo=github&amp;logoColor=EAE7F5" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-211B30?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=BCA3EB" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/FastAPI-211B30?style=for-the-badge&amp;logo=fastapi&amp;logoColor=8CCEC9" alt="FastAPI" />
 </p>
 
 <p align="center"><img src="assets/heading-projects.png" width="100%" alt="Featured Projects" /></p>
@@ -41,6 +41,8 @@
 <p align="center"><img src="assets/phishshield-card.png" width="100%" alt="PhishShield — Phishing URL detection using machine learning. Python, machine learning, FastAPI." /></p>
 
 PhishShield explores how machine learning can identify suspicious URLs and support safer browsing.
+
+*Repository link will be added when the project is available publicly.*
 
 <!-- Uncomment after publishing the repository and replacing the repository name:
 [View PhishShield repository](https://github.com/ahtajimty/YOUR_PHISHSHIELD_REPO)
@@ -61,9 +63,12 @@ Short, accurate project description.
 
 <p align="center"><img src="assets/heading-languages.png" width="100%" alt="Most-used Languages" /></p>
 
+<p align="center"><em>Language statistics will appear here once public source-code projects are available.</em></p>
+<!-- Enable when language data is available; remove the note above.
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahtajimty&amp;layout=compact&amp;bg_color=101323&amp;title_color=E8CA82&amp;text_color=EAE7F5&amp;border_color=554668" width="390" alt="Most-used repository languages" />
 </p>
+-->
 
 <p align="center"><img src="assets/heading-contributions.png" width="100%" alt="Contribution Graph" /></p>
 
@@ -83,5 +88,4 @@ Short, accurate project description.
 -->
 
 <p align="center"><img src="assets/stardust-divider.png" width="65%" alt="" /></p>
-<p align="center"><em>Until Our Stars Align Again</em><br />Keep learning · Keep dreaming · Keep creating</p>
-<p align="center"><img src="assets/farewell-lake.png" width="100%" alt="Golden moonlight reflected on a peaceful lake" /></p>
+<p align="center"><img src="assets/farewell-v4.jpg" width="100%" alt="Until Our Stars Align Again. Keep learning, keep dreaming, keep creating." /></p>
