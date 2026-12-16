@@ -77,21 +77,23 @@
 <!-- FEATURED PROJECTS -->
 
 <p align="center">
-  <img src="assets/heading-projects.png" width="100%" alt="Featured Projects" />
+  <img src="assets/heading-projects.png"
+       width="100%"
+       alt="Featured Projects" />
 </p>
 
 <p align="center">
   <em>Little creations from my universe.</em>
 </p>
 
+<br />
+
 <!-- PROJECT 1: PHISHSHIELD -->
 
 <p align="center">
-  <img src="assets/phishshield-card-v2.png" width="100%" alt="PhishShield — Phishing URL Detection using Machine Learning" />
-</p>
-
-<p align="center">
-  PhishShield explores how machine learning can identify suspicious URLs and support safer browsing.
+  <img src="assets/phishshield-final.png"
+       width="100%"
+       alt="PhishShield — Phishing URL Detection using Machine Learning" />
 </p>
 
 <br />
@@ -100,26 +102,19 @@
 
 <p align="center">
   <a href="https://github.com/ahtajimty/Airplane-Ticket-Booking-System">
-    <img src="assets/airplane-card.svg" width="100%" alt="Airplane Ticket Booking System" />
-  </a>
-</p>
-
-<p align="center">
-  <em>Every journey begins with a destination and a dream.</em>
-</p>
-
-<p align="center">
-  A console-based airline reservation system featuring user authentication,
-  passenger management, seat reservations and simulated payments.
-</p>
-
-<p align="center">
-  <a href="https://github.com/ahtajimty/Airplane-Ticket-Booking-System">
-    <img src="https://img.shields.io/badge/Explore_Project-34354B?style=for-the-badge&amp;logo=github&amp;logoColor=E8CA82" alt="Explore Project" />
+    <img src="assets/airplane-final.png"
+         width="100%"
+         alt="Airplane Ticket Booking System" />
   </a>
 </p>
 
 <br />
+
+<p align="center">
+  <img src="assets/stardust-divider.png"
+       width="65%"
+       alt="Celestial divider" />
+</p>
 
 <!-- GITHUB STATISTICS -->
 
